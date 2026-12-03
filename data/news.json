@@ -1,14 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T03:18:39.724612+08:00",
+  "updated_at": "2026-12-04T06:56:42.196934+08:00",
   "items": [
+    {
+      "id": "ae10f2d0d3bac249",
+      "title": "大蒜行情：货多压市 蒜价下滑",
+      "source": "51garlic",
+      "source_name": "国际大蒜贸易网",
+      "url": "https://www.51garlic.com/zx/show.php?itemid=7026",
+      "published_at": "2026-12-04T06:56:34.939330+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
     {
       "id": "990f362bf538e534",
       "title": "大蒜行情：待售货源增多 蒜市行情微弱",
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7025",
-      "published_at": "2026-12-03T03:18:33.880477+08:00",
+      "published_at": "2026-12-04T06:56:34.939353+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -18,7 +28,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7024",
-      "published_at": "2026-12-03T03:18:33.880505+08:00",
+      "published_at": "2026-12-04T06:56:34.939363+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -28,7 +38,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7023",
-      "published_at": "2026-12-03T03:18:33.880519+08:00",
+      "published_at": "2026-12-04T06:56:34.939374+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -38,7 +48,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7022",
-      "published_at": "2026-12-03T03:18:33.880532+08:00",
+      "published_at": "2026-12-04T06:56:34.939383+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -48,7 +58,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7020",
-      "published_at": "2026-12-03T03:18:33.880551+08:00",
+      "published_at": "2026-12-04T06:56:34.939396+08:00",
       "tag": "成本动态",
       "tag_type": "cost"
     },
@@ -58,7 +68,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7019",
-      "published_at": "2026-12-03T03:18:33.880563+08:00",
+      "published_at": "2026-12-04T06:56:34.939408+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -68,7 +78,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7018",
-      "published_at": "2026-12-03T03:18:33.880579+08:00",
+      "published_at": "2026-12-04T06:56:34.939416+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -78,7 +88,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7017",
-      "published_at": "2026-12-03T03:18:33.880590+08:00",
+      "published_at": "2026-12-04T06:56:34.939425+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -88,7 +98,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7016",
-      "published_at": "2026-12-03T03:18:33.880605+08:00",
+      "published_at": "2026-12-04T06:56:34.939436+08:00",
       "tag": "产区动态",
       "tag_type": "dynamics"
     },
@@ -98,7 +108,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7015",
-      "published_at": "2026-12-03T03:18:33.880618+08:00",
+      "published_at": "2026-12-04T06:56:34.939445+08:00",
       "tag": "产区动态",
       "tag_type": "dynamics"
     },
@@ -108,7 +118,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7014",
-      "published_at": "2026-12-03T03:18:33.880632+08:00",
+      "published_at": "2026-12-04T06:56:34.939453+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -118,7 +128,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7013",
-      "published_at": "2026-12-03T03:18:33.880646+08:00",
+      "published_at": "2026-12-04T06:56:34.939461+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -128,7 +138,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7012",
-      "published_at": "2026-12-03T03:18:33.880657+08:00",
+      "published_at": "2026-12-04T06:56:34.939469+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -138,7 +148,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7011",
-      "published_at": "2026-12-03T03:18:33.880668+08:00",
+      "published_at": "2026-12-04T06:56:34.939478+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -148,7 +158,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7010",
-      "published_at": "2026-12-03T03:18:33.880679+08:00",
+      "published_at": "2026-12-04T06:56:34.939489+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -158,7 +168,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7009",
-      "published_at": "2026-12-03T03:18:33.880691+08:00",
+      "published_at": "2026-12-04T06:56:34.939497+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -168,7 +178,7 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7008",
-      "published_at": "2026-12-03T03:18:33.880702+08:00",
+      "published_at": "2026-12-04T06:56:34.939506+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -178,17 +188,67 @@
       "source": "51garlic",
       "source_name": "国际大蒜贸易网",
       "url": "https://www.51garlic.com/zx/show.php?itemid=7007",
-      "published_at": "2026-12-03T03:18:33.880714+08:00",
+      "published_at": "2026-12-04T06:56:34.939514+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
     {
-      "id": "b6e879728a4fac91",
-      "title": "大蒜产区：冷空气抵达 雨后大降温",
-      "source": "51garlic",
-      "source_name": "国际大蒜贸易网",
-      "url": "https://www.51garlic.com/zx/show.php?itemid=7006",
-      "published_at": "2026-12-03T03:18:33.880725+08:00",
+      "id": "67ef99a7109b685b",
+      "title": "11月19日莱芜市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26111911/8BF4FFAC6A3ED303.html",
+      "published_at": "2026-12-04T06:56:38.841932+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
+    {
+      "id": "934319578fd36635",
+      "title": "11月19日兰陵市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26111911/3051339C4665DABE.html",
+      "published_at": "2026-12-04T06:56:38.841955+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
+    {
+      "id": "643e5f352fab5fa5",
+      "title": "11月19日邳州市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26111911/ABBD35238CA721DF.html",
+      "published_at": "2026-12-04T06:56:38.841962+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
+    {
+      "id": "65020cd98224505c",
+      "title": "11月19日中牟市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26111911/4589BB80D00BC96C.html",
+      "published_at": "2026-12-04T06:56:38.841968+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
+    {
+      "id": "4c696fb4d40db889",
+      "title": "11月19日杞县市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26111911/9257296D4CA99695.html",
+      "published_at": "2026-12-04T06:56:38.841973+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
+    {
+      "id": "d2fc26709a079053",
+      "title": "11月19日金乡市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26111911/A2FB2E15D8D2EEF5.html",
+      "published_at": "2026-12-04T06:56:38.841978+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -198,7 +258,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26111811/30C7BD624C26DE1B.html",
-      "published_at": "2026-12-03T03:18:35.415124+08:00",
+      "published_at": "2026-12-04T06:56:38.841986+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -208,7 +268,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26111811/B5252164D2A30A1C.html",
-      "published_at": "2026-12-03T03:18:35.415149+08:00",
+      "published_at": "2026-12-04T06:56:38.841991+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -218,7 +278,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26111811/2140C3AB74E8CDEF.html",
-      "published_at": "2026-12-03T03:18:35.415166+08:00",
+      "published_at": "2026-12-04T06:56:38.841996+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -228,7 +288,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26111811/CAE24D84A2CAE52B.html",
-      "published_at": "2026-12-03T03:18:35.415174+08:00",
+      "published_at": "2026-12-04T06:56:38.842001+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -238,67 +298,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26111811/7BDAD32181A10B26.html",
-      "published_at": "2026-12-03T03:18:35.415184+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "2abac49047721412",
-      "title": "11月18日金乡市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26111811/D0244FBC61110026.html",
-      "published_at": "2026-12-03T03:18:35.415192+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "c4a5f037b3e2bd0b",
-      "title": "11月17日莱芜市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26111714/4E4CE4199B5F812C.html",
-      "published_at": "2026-12-03T03:18:35.415199+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "917099b554c62b6a",
-      "title": "11月17日兰陵市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26111711/897153A41958D1B0.html",
-      "published_at": "2026-12-03T03:18:35.415206+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "b135a73955eb8b9f",
-      "title": "11月17日邳州市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26111711/BA6ED3B7F2C9142E.html",
-      "published_at": "2026-12-03T03:18:35.415213+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "ef02c36a9c05f1ef",
-      "title": "11月17日中牟市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26111711/DF8E207BD44B486C.html",
-      "published_at": "2026-12-03T03:18:35.415223+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "1951f4c8ed578244",
-      "title": "11月17日杞县市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26111711/235C7C069EBC6EAC.html",
-      "published_at": "2026-12-03T03:18:35.415230+08:00",
+      "published_at": "2026-12-04T06:56:38.842005+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     }
