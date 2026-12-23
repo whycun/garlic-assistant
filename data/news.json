@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T12:11:15.509429+08:00",
+  "updated_at": "2026-12-23T19:44:39.603793+08:00",
   "items": [
     {
       "id": "f92e06077512c89c",
@@ -8,7 +8,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://mfs.mysteelcdn.com/group1/M00/50/43/rBL632TkJIiAJdSKAALttdJCLyA929.pdf",
-      "published_at": "2026-12-23T12:11:12.214523+08:00",
+      "published_at": "2026-12-23T19:44:35.443340+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -18,7 +18,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://mfs.mysteelcdn.com/group1/M00/18/22/rBL64GnLLmCAP9ubAAKwiPN2RQU382.pdf",
-      "published_at": "2026-12-23T12:11:12.214549+08:00",
+      "published_at": "2026-12-23T19:44:35.443370+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -28,7 +28,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://www.jgjcndrc.org.cn/detail?clmId=1834875465901326337&tId=2071528640115425281",
-      "published_at": "2026-12-23T12:11:12.214564+08:00",
+      "published_at": "2026-12-23T19:44:35.443398+08:00",
       "tag": "深度分析",
       "tag_type": "deep"
     },
@@ -38,7 +38,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://www.jgjcndrc.org.cn/detail?clmId=1834875465901326337&tId=2128393754986463233",
-      "published_at": "2026-12-23T12:11:12.214570+08:00",
+      "published_at": "2026-12-23T19:44:35.443406+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -48,7 +48,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://ncp.mysteel.com/a/26122109/2AFD3E1FA622C0DC.html",
-      "published_at": "2026-12-23T12:11:12.214580+08:00",
+      "published_at": "2026-12-23T19:44:35.443417+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -58,7 +58,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://ncp.mysteel.com/a/26122109/2BC577DCEFB62009.html",
-      "published_at": "2026-12-23T12:11:12.214586+08:00",
+      "published_at": "2026-12-23T19:44:35.443425+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -68,7 +68,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://ncp.mysteel.com/a/26121912/EBA869E48D3CEBCF.html",
-      "published_at": "2026-12-23T12:11:12.214591+08:00",
+      "published_at": "2026-12-23T19:44:35.443433+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -78,7 +78,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://ncp.mysteel.com/a/26122309/70D16E0E33CC6D7D.html",
-      "published_at": "2026-12-23T12:11:12.214630+08:00",
+      "published_at": "2026-12-23T19:44:35.443517+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -88,27 +88,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://ncp.mysteel.com/a/26122308/A3717E2706BC99A8.html",
-      "published_at": "2026-12-23T12:11:12.214636+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "cd4857093bcbbdc7",
-      "title": "Mysteel早报：山东豆粕现货价格预计下调（20261223）",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://ncp.mysteel.com/a/26122308/FC2FD18E65FDC28A.html",
-      "published_at": "2026-12-23T12:11:12.214646+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "019b405f7dc7cbea",
-      "title": "Mysteel早报：华东豆粕市场行情震荡运行（20261223）",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://ncp.mysteel.com/a/26122308/FF6F2F6FFCB01B36.html",
-      "published_at": "2026-12-23T12:11:12.214652+08:00",
+      "published_at": "2026-12-23T19:44:35.443523+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -118,7 +98,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://ncp.mysteel.com/a/26122215/766A507451075414.html",
-      "published_at": "2026-12-23T12:11:12.214669+08:00",
+      "published_at": "2026-12-23T19:44:35.443548+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -128,7 +108,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://ncp.mysteel.com/a/26122211/198182A80D7C9F57.html",
-      "published_at": "2026-12-23T12:11:12.214674+08:00",
+      "published_at": "2026-12-23T19:44:35.443555+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -138,7 +118,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://ncp.mysteel.com/a/26122115/54280ACAE0A5A99D.html",
-      "published_at": "2026-12-23T12:11:12.214681+08:00",
+      "published_at": "2026-12-23T19:44:35.443566+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -148,9 +128,29 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://ncp.mysteel.com/a/26122114/E053C67B88751E71.html",
-      "published_at": "2026-12-23T12:11:12.214687+08:00",
+      "published_at": "2026-12-23T19:44:35.443572+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
+    },
+    {
+      "id": "684adac522ccb8ed",
+      "title": "Mysteel日报：今日玉米淀粉市场价格跌势放缓（20261223）",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://ncp.mysteel.com/a/26122319/28B6B860F602DDB8.html",
+      "published_at": "2026-12-23T19:44:35.443599+08:00",
+      "tag": "产区动态",
+      "tag_type": "dynamics"
+    },
+    {
+      "id": "0491f3586222f6ae",
+      "title": "Mysteel日报：马铃薯淀粉市场弱稳运行（20261223）",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://ncp.mysteel.com/a/26122318/5008CB2BCC8888BD.html",
+      "published_at": "2026-12-23T19:44:35.443606+08:00",
+      "tag": "产区动态",
+      "tag_type": "dynamics"
     },
     {
       "id": "569d0da8b5d9d5c0",
@@ -158,7 +158,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46279127.html",
-      "published_at": "2026-12-23T12:11:13.918685+08:00",
+      "published_at": "2026-12-23T19:44:37.304311+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -168,7 +168,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46239479.html",
-      "published_at": "2026-12-23T12:11:13.918704+08:00",
+      "published_at": "2026-12-23T19:44:37.304334+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -178,7 +178,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46286865.html",
-      "published_at": "2026-12-23T12:11:13.918709+08:00",
+      "published_at": "2026-12-23T19:44:37.304343+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -188,7 +188,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46290662.html",
-      "published_at": "2026-12-23T12:11:13.918714+08:00",
+      "published_at": "2026-12-23T19:44:37.304348+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -198,7 +198,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46290476.html",
-      "published_at": "2026-12-23T12:11:13.918719+08:00",
+      "published_at": "2026-12-23T19:44:37.304354+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -208,7 +208,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46286584.html",
-      "published_at": "2026-12-23T12:11:13.918724+08:00",
+      "published_at": "2026-12-23T19:44:37.304360+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -218,7 +218,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46281628.html",
-      "published_at": "2026-12-23T12:11:13.918729+08:00",
+      "published_at": "2026-12-23T19:44:37.304371+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -228,7 +228,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46136177.html",
-      "published_at": "2026-12-23T12:11:13.918734+08:00",
+      "published_at": "2026-12-23T19:44:37.304382+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -238,7 +238,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/45415343.html",
-      "published_at": "2026-12-23T12:11:13.918743+08:00",
+      "published_at": "2026-12-23T19:44:37.304387+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -248,7 +248,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/44845394.html",
-      "published_at": "2026-12-23T12:11:13.918748+08:00",
+      "published_at": "2026-12-23T19:44:37.304392+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -258,7 +258,7 @@
       "source": "agri",
       "source_name": "中国农业信息网",
       "url": "https://www.agri.cn./202610/t20261009_8875465.htm",
-      "published_at": "2026-12-23T12:11:15.509034+08:00",
+      "published_at": "2026-12-23T19:44:39.603280+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -268,7 +268,7 @@
       "source": "agri",
       "source_name": "中国农业信息网",
       "url": "https://www.agri.cn./202610/t20261009_8875291.htm",
-      "published_at": "2026-12-23T12:11:15.509058+08:00",
+      "published_at": "2026-12-23T19:44:39.603305+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -278,7 +278,7 @@
       "source": "agri",
       "source_name": "中国农业信息网",
       "url": "https://www.agri.cn./202606/t20260623_8847136.htm",
-      "published_at": "2026-12-23T12:11:15.509078+08:00",
+      "published_at": "2026-12-23T19:44:39.603333+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     }
