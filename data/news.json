@@ -1,14 +1,74 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T21:48:08.511669+08:00",
+  "updated_at": "2026-12-30T12:16:01.535310+08:00",
   "items": [
+    {
+      "id": "fab9bc879f6f07dd",
+      "title": "12月16日莱芜市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26121611/1A223E7A68562E99.html",
+      "published_at": "2026-12-30T12:15:57.937072+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
+    {
+      "id": "6a0c5dfd944d4aaa",
+      "title": "12月16日兰陵市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26121611/DA5ACD8CDE668F93.html",
+      "published_at": "2026-12-30T12:15:57.937091+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
+    {
+      "id": "2b919bfea8ca6efc",
+      "title": "12月16日邳州市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26121611/BA6730F872D24BD5.html",
+      "published_at": "2026-12-30T12:15:57.937102+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
+    {
+      "id": "f14f501da11e380f",
+      "title": "12月16日中牟市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26121611/EEA988150BB1ADB0.html",
+      "published_at": "2026-12-30T12:15:57.937114+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
+    {
+      "id": "bd76ae7dcd20ace7",
+      "title": "12月16日杞县市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26121611/F3A11ABF62DA915F.html",
+      "published_at": "2026-12-30T12:15:57.937127+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
+    {
+      "id": "51b9647c30eaac7b",
+      "title": "12月16日金乡市场大蒜价格行情",
+      "source": "mysteel",
+      "source_name": "Mysteel",
+      "url": "https://guoshu.mysteel.com/dasuan/m/26121611/E4F95679E7B20AD0.html",
+      "published_at": "2026-12-30T12:15:57.937133+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
     {
       "id": "e8f017f5e5027279",
       "title": "12月15日莱芜市场大蒜价格行情",
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121515/D5DED1DE58435B05.html",
-      "published_at": "2026-12-29T21:48:04.750229+08:00",
+      "published_at": "2026-12-30T12:15:57.937139+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -18,7 +78,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121515/BFD9A04268CF9EC4.html",
-      "published_at": "2026-12-29T21:48:04.750252+08:00",
+      "published_at": "2026-12-30T12:15:57.937145+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -28,7 +88,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121515/2C9D68A34AD572A1.html",
-      "published_at": "2026-12-29T21:48:04.750261+08:00",
+      "published_at": "2026-12-30T12:15:57.937151+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -38,7 +98,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121515/7CDC943F1A5E4240.html",
-      "published_at": "2026-12-29T21:48:04.750266+08:00",
+      "published_at": "2026-12-30T12:15:57.937157+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -48,7 +108,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121515/305780ECC5C9E06C.html",
-      "published_at": "2026-12-29T21:48:04.750271+08:00",
+      "published_at": "2026-12-30T12:15:57.937163+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -58,7 +118,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121515/6838C767C54E33F1.html",
-      "published_at": "2026-12-29T21:48:04.750277+08:00",
+      "published_at": "2026-12-30T12:15:57.937169+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -68,7 +128,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121411/BEABBA53CFF50218.html",
-      "published_at": "2026-12-29T21:48:04.750282+08:00",
+      "published_at": "2026-12-30T12:15:57.937175+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -78,7 +138,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121411/AAB2F51C9C7C7291.html",
-      "published_at": "2026-12-29T21:48:04.750289+08:00",
+      "published_at": "2026-12-30T12:15:57.937181+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -88,7 +148,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121411/8692C1AABE366EDA.html",
-      "published_at": "2026-12-29T21:48:04.750294+08:00",
+      "published_at": "2026-12-30T12:15:57.937192+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -98,7 +158,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121411/0C837455F84DECB0.html",
-      "published_at": "2026-12-29T21:48:04.750303+08:00",
+      "published_at": "2026-12-30T12:15:57.937198+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -108,7 +168,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121411/BA802290A237E177.html",
-      "published_at": "2026-12-29T21:48:04.750309+08:00",
+      "published_at": "2026-12-30T12:15:57.937204+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -118,7 +178,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121411/421C109EB04EE0C0.html",
-      "published_at": "2026-12-29T21:48:04.750313+08:00",
+      "published_at": "2026-12-30T12:15:57.937210+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -128,67 +188,7 @@
       "source": "mysteel",
       "source_name": "Mysteel",
       "url": "https://guoshu.mysteel.com/dasuan/m/26121111/8E34C90361A46291.html",
-      "published_at": "2026-12-29T21:48:04.750318+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "de9530903bc24b66",
-      "title": "12月11日兰陵市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26121111/62FE72A73209C59D.html",
-      "published_at": "2026-12-29T21:48:04.750322+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "8d5f5f57cdca87ea",
-      "title": "12月11日中牟市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26121110/607C1C691EC43AE7.html",
-      "published_at": "2026-12-29T21:48:04.750326+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "aa5e56ca6a9f14f0",
-      "title": "12月11日杞县市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26121110/E5311BFA35134045.html",
-      "published_at": "2026-12-29T21:48:04.750330+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "d0459347df1c5fcd",
-      "title": "12月11日邳州市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26121109/004CC5645B9E3B7C.html",
-      "published_at": "2026-12-29T21:48:04.750335+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "7b6accde72af3957",
-      "title": "12月11日金乡市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26121109/D07A43FA50B935FD.html",
-      "published_at": "2026-12-29T21:48:04.750339+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "4ab9b115402481b2",
-      "title": "12月10日莱芜市场大蒜价格行情",
-      "source": "mysteel",
-      "source_name": "Mysteel",
-      "url": "https://guoshu.mysteel.com/dasuan/m/26121011/80901D0951BE018B.html",
-      "published_at": "2026-12-29T21:48:04.750343+08:00",
+      "published_at": "2026-12-30T12:15:57.937216+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -198,7 +198,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46335303.html",
-      "published_at": "2026-12-29T21:48:06.362068+08:00",
+      "published_at": "2026-12-30T12:15:59.284288+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -208,27 +208,17 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46310821.html",
-      "published_at": "2026-12-29T21:48:06.362090+08:00",
+      "published_at": "2026-12-30T12:15:59.284307+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
     {
-      "id": "569d0da8b5d9d5c0",
-      "title": "大蒜周评：实际天气未达预期，产地蒜价下跌（20261211-1217）",
+      "id": "66de768a9fabd490",
+      "title": "大蒜月评：11月份市场供应宽松，产地蒜价下跌（2026年11月）",
       "source": "sci99",
       "source_name": "卓创资讯",
-      "url": "https://primagri.sci99.com/info/46279127.html",
-      "published_at": "2026-12-29T21:48:06.362095+08:00",
-      "tag": "行情分析",
-      "tag_type": "analysis"
-    },
-    {
-      "id": "9af2a5f5a6b7a82a",
-      "title": "金乡产地红皮大蒜行情快报（20261225）",
-      "source": "sci99",
-      "source_name": "卓创资讯",
-      "url": "https://primagri.sci99.com/info/46346791.html",
-      "published_at": "2026-12-29T21:48:06.362106+08:00",
+      "url": "https://primagri.sci99.com/info/46124908.html",
+      "published_at": "2026-12-30T12:15:59.284320+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -238,7 +228,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46346304.html",
-      "published_at": "2026-12-29T21:48:06.362111+08:00",
+      "published_at": "2026-12-30T12:15:59.284339+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -248,7 +238,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46348715.html",
-      "published_at": "2026-12-29T21:48:06.362115+08:00",
+      "published_at": "2026-12-30T12:15:59.284348+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -258,7 +248,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46341910.html",
-      "published_at": "2026-12-29T21:48:06.362119+08:00",
+      "published_at": "2026-12-30T12:15:59.284355+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -268,7 +258,7 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46327909.html",
-      "published_at": "2026-12-29T21:48:06.362127+08:00",
+      "published_at": "2026-12-30T12:15:59.284368+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -278,7 +268,17 @@
       "source": "sci99",
       "source_name": "卓创资讯",
       "url": "https://primagri.sci99.com/info/46325545.html",
-      "published_at": "2026-12-29T21:48:06.362130+08:00",
+      "published_at": "2026-12-30T12:15:59.284374+08:00",
+      "tag": "行情分析",
+      "tag_type": "analysis"
+    },
+    {
+      "id": "88aabf181c3345cd",
+      "title": "大蒜市场价格评估日度报告（20261218）",
+      "source": "sci99",
+      "source_name": "卓创资讯",
+      "url": "https://primagri.sci99.com/info/46290662.html",
+      "published_at": "2026-12-30T12:15:59.284380+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -288,7 +288,7 @@
       "source": "agri",
       "source_name": "中国农业信息网",
       "url": "https://www.agri.cn./202610/t20261009_8875465.htm",
-      "published_at": "2026-12-29T21:48:08.511304+08:00",
+      "published_at": "2026-12-30T12:16:01.534766+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     },
@@ -298,7 +298,7 @@
       "source": "agri",
       "source_name": "中国农业信息网",
       "url": "https://www.agri.cn./202610/t20261009_8875291.htm",
-      "published_at": "2026-12-29T21:48:08.511320+08:00",
+      "published_at": "2026-12-30T12:16:01.534786+08:00",
       "tag": "行情分析",
       "tag_type": "analysis"
     }
